@@ -1,5 +1,5 @@
-![GameScreen](https://github.com/Jonoabbo/Soft20091Project/blob/master/documentation/usecase_gamescreen.png)
+![GameScreen](https://github.com/Jonoabbo/Soft20091Project/blob/master/design/usecase_gamescreen.png)
 
-![Menu](https://github.com/Jonoabbo/Soft20091Project/blob/master/documentation/usecase_menu.png)
+![Menu](https://github.com/Jonoabbo/Soft20091Project/blob/master/design/usecase_menu.png)
 
-![Shop](https://github.com/Jonoabbo/Soft20091Project/blob/master/documentation/usecase_shop.png)
+![Shop](https://github.com/Jonoabbo/Soft20091Project/blob/master/design/usecase_shop.png)
